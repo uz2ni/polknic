@@ -44,6 +44,7 @@
 | `board_heart` | 없음 | 기술 요청에 하트 |
 | `board_delete` | `kind`(guest/req) | 이번 접속에 붙인 내 글 지우기 |
 | `donate_click` | 없음 | "응원하기" 버튼(카메라 아이콘 왼쪽, 좁은 화면은 로고 아래. 크티 후원 페이지 새 탭) |
+| `fireworks_watch` | 없음 | 밤 9시 불꽃놀이가 시작될 때 게임에 들어와 있던 사람(그날 한 번, 도중에 들어오면 들어온 때) |
 | `page_view` | `return_visit`(true) | 위 재방문 page_view |
 | `app_install` | 없음 | 홈 화면 앱 설치(안드로이드 Chrome 등 `appinstalled`가 오는 브라우저만. 아이폰은 안 옴) |
 | `app_first_open` | `platform`(ios/other) | 홈 화면 아이콘(전체 화면)으로 처음 연 때, 기기당 한 번(`pole-app-opened`). 아이폰 설치 수는 이걸로 셈 |
