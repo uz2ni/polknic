@@ -70,7 +70,7 @@ const FACES = new Set(['auto', 'open', 'wink', 'joy', 'wow', 'pant']);
 const EMOTES = new Set(['heart', 'note', 'wow', 'sparkle', 'sweat']);
 const ACTS = new Set(['clap', 'wave', 'poke', 'flinch']);   // 한 번 하고 끝나는 몸짓(박수·인사·찌르기·찔려서 움찔), index.html ACTS와 맞출 것
 const POKE_GAP = 1500;   // 찌르기는 1.5초에 한 번
-const SNACKS = new Set(['coffee', 'shake', 'ion', 'chicken', 'tanghulu']);   // 매점 간식(손에 든 것, 웹 index.html SNACKS와 맞출 것)
+const SNACKS = new Set(['coffee', 'shake', 'ion', 'chicken', 'tanghulu', 'marshmallow']);   // 손에 든 간식(매점 5종 + 모닥불 마시멜로, 웹 index.html SNACKS와 맞출 것)
 const LOOK_KEYS = ['top', 'topColor', 'bottom', 'bottomColor', 'shoes', 'hair', 'acc', 'hairColor', 'eyeColor', 'skin'];
 const POLES = 3;   // 호숫가마다 폴 3개(index.html POLES와 같은 수)
 const MAX_MSG = 2048, MAX_PER_SEC = 30, CHAT_LEN = 60, CHAT_GAP = 1000;

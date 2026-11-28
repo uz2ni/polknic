@@ -26,7 +26,7 @@
 | `pose_start` | `pose` | 폴 동작 버튼(체어·P포즈·헤라·브라스·스플릿) |
 | `duo_start` | `kind`(stack 눈사람·fly 회전목마·ball 탕후루), `n`(인원) | 같이 타기 동작 시작 |
 | `stretch` | `pose` | 매트 위 스트레칭 동작 |
-| `sit` | `spot`(ground/bench/mat/chair) | 앉기 (chair는 간식 테이블 의자) |
+| `sit` | `spot`(ground/bench/mat/chair/campfire) | 앉기 (chair는 간식 테이블 의자, campfire는 모닥불 통나무) |
 | `face_change` | `face` | 표정 고르기 |
 | `outfit_change` | `slot`, `value` | 옷장에서 옷·헤어·색 고르기 |
 | `bgm_toggle` | `on` | BGM 켜기/끄기 |
@@ -36,7 +36,7 @@
 | `photo_take` | 없음 | 셔터 |
 | `photo_save` | `how`(share/download) | 사진 저장 |
 | `chat_send` | 없음 | 채팅 보냄 (내용은 안 보냄) |
-| `snack_buy` | `item`(coffee/shake/ion/chicken/tanghulu) | 매점에서 간식 주문(맨 앞 차례에서 고른 순간) |
+| `snack_buy` | `item`(coffee/shake/ion/chicken/tanghulu/marshmallow) | 매점에서 간식 주문(맨 앞 차례에서 고른 순간). marshmallow는 모닥불 통나무에서 "마시멜로 굽기"를 누른 순간 |
 | `snack_finish` | `item` | "한 입"을 눌러 간식을 다 먹음(마지막 한 입) |
 | `gesture` | `kind`(clap/wave/poke/light) | 박수·인사 버튼, 다른 사람 메뉴의 콕 찌르기, 폰 라이트 켜기(light, 켤 때만) |
 | `board_open` | `from`(icon/board/mailbox) | 게시판 열기. 오른쪽 위 아이콘, 호숫가의 게시판(방명록 탭), 우체통(운영자에게 탭) 중 어디서 열었는지 |
